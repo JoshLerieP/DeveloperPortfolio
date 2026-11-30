@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Joshua Lerie Payonan | AI & Automation Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-dot"></span>
+        Joshua Lerie Payonan
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#tech-stack">Tech Stack</a>
+        <a href="#why-me">Why Choose Me</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" aria-label="Toggle theme" title="Switch Dark / Light Mode">
+          <span id="themeIcon">☀️</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero / Profile Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid reveal">
+          <div class="hero-content">
+            <div class="eyebrow">
+              <span class="status-dot"></span>
+              AI &amp; Automation Solutions Developer • Metro Manila, PH
+            </div>
+
+            <h1>
+              Joshua Lerie Payonan
+              <span class="sub-headline">AI-Enabled Systems, Python &amp; Workflow Automation</span>
+            </h1>
+
+            <p class="hero-bio">
+              Licensed Electronics Engineer and Systems Engineer currently pursuing a <strong>Master of Engineering in Artificial Intelligence</strong> at the University of the Philippines Diliman.
+              I build Python automations, AI data pipelines, production knowledge bots, and full-stack Microsoft Power Platform applications to replace manual work with reliable systems.
+            </p>
+
+            <div class="hero-pills">
+              <span><i data-lucide="graduation-cap"></i> MEng in Artificial Intelligence — UP Diliman</span>
+              <span><i data-lucide="cpu"></i> Licensed Electronics Engineer (PRC)</span>
+              <span><i data-lucide="code"></i> AI-First &amp; Automation-Focused</span>
+            </div>
+
+            <div class="hero-cta">
+              <a href="#projects" class="btn btn-primary">View Projects (6)</a>
+              <a href="#contact" class="btn btn-secondary">Contact Info</a>
+            </div>
+          </div>
+
+          <!-- Profile Photo + Key Numbers -->
+          <div class="hero-visual">
+            <div class="avatar-ring">
+              <img
+                src="assets/joshua.png"
+                alt="Joshua Lerie Payonan"
+                class="profile-img"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+              />
+              <div class="fallback-avatar">JP</div>
+            </div>
+
+            <div class="hero-stats">
+              <div class="stat-card highlight">
+                <div class="stat-val">$400K CAD</div>
+                <div class="stat-lbl">Saved via Python</div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-val">15M+</div>
+                <div class="stat-lbl">PDFs Extracted</div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-val">96%</div>
+                <div class="stat-lbl">Doc Prep Time Cut</div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-val">100% Solo</div>
+                <div class="stat-lbl">CRM &amp; Portal Build</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tech Stack Directly Under Profile Info -->
+        <div id="tech-stack" class="stack-panel reveal">
+          <div class="stack-panel-header">
+            <span class="section-tag">Core Technical Stack</span>
+            <span class="stack-note">Full Power Platform • Python &amp; AI • APIs &amp; Workflow Automation</span>
+          </div>
+
+          <div class="stack-groups">
+            <div class="stack-group">
+              <div class="stack-group-label">AI, Python &amp; Data</div>
+              <div class="stack-items">
+                <span class="stack-badge"><i data-lucide="terminal"></i> Python</span>
+                <span class="stack-badge"><i data-lucide="brain-circuit"></i> Machine Learning</span>
+                <span class="stack-badge"><i data-lucide="bot"></i> Copilot Studio</span>
+                <span class="stack-badge"><i data-lucide="sparkles"></i> AI Builder &amp; LLMs</span>
+                <span class="stack-badge"><i data-lucide="braces"></i> Structured JSON</span>
+                <span class="stack-badge"><i data-lucide="database"></i> SQL / MSSQL</span>
+                <span class="stack-badge"><i data-lucide="code-2"></i> JavaScript</span>
+              </div>
+            </div>
+
+            <div class="stack-group">
+              <div class="stack-group-label">Microsoft Power Platform</div>
+              <div class="stack-items">
+                <span class="stack-badge"><i data-lucide="layout-dashboard"></i> Power Apps</span>
+                <span class="stack-badge"><i data-lucide="globe"></i> Power Pages</span>
+                <span class="stack-badge"><i data-lucide="zap"></i> Power Automate</span>
+                <span class="stack-badge"><i data-lucide="bar-chart-3"></i> Power BI</span>
+                <span class="stack-badge"><i data-lucide="table-2"></i> Dataverse</span>
+                <span class="stack-badge"><i data-lucide="folder-sync"></i> SharePoint</span>
+                <span class="stack-badge"><i data-lucide="shield-check"></i> Entra ID (Azure AD)</span>
+              </div>
+            </div>
+
+            <div class="stack-group">
+              <div class="stack-group-label">Automation &amp; APIs</div>
+              <div class="stack-items">
+                <span class="stack-badge"><i data-lucide="workflow"></i> n8n</span>
+                <span class="stack-badge"><i data-lucide="cog"></i> Make.com</span>
+                <span class="stack-badge"><i data-lucide="repeat"></i> Zapier</span>
+                <span class="stack-badge"><i data-lucide="webhook"></i> REST APIs &amp; Webhooks</span>
+                <span class="stack-badge"><i data-lucide="file-text"></i> Encodian API</span>
+                <span class="stack-badge"><i data-lucide="pen-tool"></i> Adobe Sign &amp; DocuSign API</span>
+                <span class="stack-badge"><i data-lucide="kanban"></i> Monday.com API</span>
+                <span class="stack-badge"><i data-lucide="git-branch"></i> Git / GitHub</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Me Section -->
+    <section id="why-me" class="section alt-bg">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Value Proposition</span>
+          <h2>Why Choose Me</h2>
+        </div>
+
+        <div class="why-grid">
+          <article class="why-card reveal">
+            <div class="why-top">
+              <div class="why-icon"><i data-lucide="brain"></i></div>
+              <span class="why-num">01</span>
+            </div>
+            <h3>AI-First Background</h3>
+            <p>
+              Currently taking my MEng in Artificial Intelligence at UP Diliman. I build ML models, prompt-driven JSON extraction pipelines, and production knowledge bots tied to real company data.
+            </p>
+          </article>
+
+          <article class="why-card reveal">
+            <div class="why-top">
+              <div class="why-icon"><i data-lucide="workflow"></i></div>
+              <span class="why-num">02</span>
+            </div>
+            <h3>Automation-Everything</h3>
+            <p>
+              If a task is manual and repetitive, I automate it—using Python, Power Automate, Make.com, n8n, Zapier, and REST APIs. Even when legacy systems have no API, I find a way to extract and integrate the data.
+            </p>
+          </article>
+
+          <article class="why-card reveal">
+            <div class="why-top">
+              <div class="why-icon"><i data-lucide="server-cog"></i></div>
+              <span class="why-num">03</span>
+            </div>
+            <h3>Deep Technical Range</h3>
+            <p>
+              Licensed Electronics Engineer and full-stack systems builder. Comfortable working across on-prem MSSQL databases, Dataverse, custom apps, client portals, APIs, and Microsoft Entra ID governance.
+            </p>
+          </article>
+
+          <article class="why-card reveal">
+            <div class="why-top">
+              <div class="why-icon"><i data-lucide="trending-up"></i></div>
+              <span class="why-num">04</span>
+            </div>
+            <h3>Measured Results</h3>
+            <p>
+              Saved a client $400,000 CAD with one Python tool, cut multi-hour document prep down to 5 minutes per file, and solo-built a complete CRM and client portal from scratch.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects Section (Full-Width Desktop Cards) -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Portfolio</span>
+          <h2>Projects &amp; Systems Built</h2>
+          <p>Filter by area or click any preview/diagram to expand full-screen.</p>
+        </div>
+
+        <!-- Category Filters -->
+        <div class="filter-bar reveal" role="tablist">
+          <button class="filter-btn active" data-filter="all">All Projects (6)</button>
+          <button class="filter-btn" data-filter="ai">AI &amp; Bots</button>
+          <button class="filter-btn" data-filter="automation">Automation &amp; APIs</button>
+          <button class="filter-btn" data-filter="power-platform">Power Platform &amp; CRM</button>
+          <button class="filter-btn" data-filter="python">Python &amp; Data</button>
+        </div>
+
+        <div class="projects-stack">
+
+          <!-- PROJECT 1: REMITCO -->
+          <article class="project-card reveal" data-categories="python automation">
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="badge badge-accent">Python • UI &amp; Web Automation</span>
+                <span class="badge badge-award">🏆 Client Award</span>
+              </div>
+
+              <h3>Remitco Cheque Extraction Tool</h3>
+              <p class="project-summary">
+                Desktop UI and Python web-automation tool built to extract 15 million PDF cheque images from a legacy platform with no API.
+              </p>
+
+              <div class="detail-list">
+                <div class="detail-row">
+                  <span class="detail-label">Problem</span>
+                  <p>Client needed ~15M historical PDF cheques extracted from Remitco (no API). The vendor quoted <strong>$400,000 CAD</strong> to export them.</p>
+                </div>
+                <div class="detail-row">
+                  <span class="detail-label">Solution</span>
+                  <p>Built a Python web-scraping tool with a clean UI where users input date ranges and cheque filters to download files straight to a network folder.</p>
+                </div>
+                <div class="detail-row">
+                  <span class="detail-label">Result</span>
+                  <p>Extracted all <strong>15 million cheques</strong>, saved <strong>$400,000 CAD</strong>, and received a client recognition award.</p>
+                </div>
+              </div>
+
+              <div class="tech-tags">
+                <span>Python</span>
+                <span>Web Automation</span>
+                <span>Desktop UI</span>
+                <span>Batch PDF Export</span>
+              </div>
+            </div>
+
+            <div class="project-artifact">
+              <div class="media-frame" data-lightbox="true" data-caption="Remitco Extraction Tool — Operator UI">
+                <img
+                  src="assets/remitco-ui.png"
+                  alt="Remitco Extraction Tool UI"
+                  class="media-img"
+                  onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                />
+                <div class="placeholder-box">
+                  <i data-lucide="monitor"></i>
+                  <div class="placeholder-title">Remitco Tool UI Screenshot</div>
+                  <div class="placeholder-hint">Save screenshot to <code>assets/remitco-ui.png</code></div>
+                </div>
+                <span class="zoom-pill"><i data-lucide="maximize-2"></i> Expand</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 2: END-TO-END CRM & PORTAL -->
+          <article class="project-card reveal" data-categories="power-platform automation">
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="badge badge-accent">Power Platform • Full CRM</span>
+                <span class="badge">Solo Developer</span>
+              </div>
+
+              <h3>End-to-End CRM, Client Portal &amp; Onboarding System</h3>
+              <p class="project-summary">
+                Built solo from scratch: an internal employee CRM, an external client login portal, and automated onboarding workflows.
+              </p>
+
+              <div class="detail-list">
+                <div class="detail-row">
+                  <span class="detail-label">Problem</span>
+                  <p>Client onboarding, project setup, and document collection relied on manual handoffs and disconnected spreadsheets.</p>
+                </div>
+                <div class="detail-row">
+                  <span class="detail-label">Solution</span>
+                  <p>Created an internal <strong>Power Apps</strong> CRM, a <strong>Power Pages</strong> portal for client login and data submission, backed by <strong>Dataverse</strong> and embedded <strong>Power Automate</strong> flows.</p>
+                </div>
+                <div class="detail-row">
+                  <span class="detail-label">Result</span>
+                  <p>Centralized all client and project records, automated onboarding steps, and gave both staff and clients one clean system.</p>
+                </div>
+              </div>
+
+              <div class="tech-tags">
+                <span>Power Apps</span>
+                <span>Power Pages</span>
+                <span>Power Automate</span>
+                <span>Dataverse</span>
+                <span>CRM Hygiene</span>
+              </div>
+            </div>
+
+            <div class="project-artifact">
+              <div class="artifact-tabs" role="tablist">
+                <button class="artifact-tab active" data-target="crm-tab-1">1. Internal CRM App</button>
+                <button class="artifact-tab" data-target="crm-tab-2">2. Client Portal</button>
+                <button class="artifact-tab" data-target="crm-tab-3">3. Power Automate Flows</button>
+              </div>
+
+              <div class="artifact-panel active" id="crm-tab-1">
+                <div class="media-frame" data-lightbox="true" data-caption="Internal Employee CRM (Power Apps)">
+                  <img
+                    src="assets/crm-app.png"
+                    alt="Internal CRM App"
+                    class="media-img"
+                    onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                  />
+                  <div class="placeholder-box">
+                    <i data-lucide="layout-dashboard"></i>
+                    <div class="placeholder-title">Internal CRM App (Power Apps)</div>
+                    <div class="placeholder-hint">Save screenshot to <code>assets/crm-app.png</code></div>
+                  </div>
+                  <span class="zoom-pill"><i data-lucide="maximize-2"></i> Expand</span>
+                </div>
+              </div>
+
+              <div class="artifact-panel" id="crm-tab-2">
+                <div class="media-frame" data-lightbox="true" data-caption="External Client Portal (Power Pages)">
+                  <img
+                    src="assets/crm-portal.png"
+                    alt="Client Portal"
+                    class="media-img"
+                    onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                  />
+                  <div class="placeholder-box">
+                    <i data-lucide="globe"></i>
+                    <div class="placeholder-title">Client Login Portal (Power Pages)</div>
+                    <div class="placeholder-hint">Save screenshot to <code>assets/crm-portal.png</code></div>
+                  </div>
+                  <span class="zoom-pill"><i data-lucide="maximize-2"></i> Expand</span>
+                </div>
+              </div>
+
+              <div class="artifact-panel" id="crm-tab-3">
+                <div class="media-frame" data-lightbox="true" data-caption="Automated Onboarding Workflows (Power Automate)">
+                  <img
+                    src="assets/crm-automate.png"
+                    alt="Power Automate Workflows"
+                    class="media-img"
+                    onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                  />
+                  <div class="placeholder-box">
+                    <i data-lucide="zap"></i>
+                    <div class="placeholder-title">Power Automate Workflows</div>
+                    <div class="placeholder-hint">Save screenshot to <code>assets/crm-automate.png</code></div>
+                  </div>
+                  <span class="zoom-pill"><i data-lucide="maximize-2"></i> Expand</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 3: MERGED AI DOC EXTRACTION + PDF GEN + ADOBE SIGN + MONDAY.COM -->
+          <article class="project-card reveal" data-categories="ai automation">
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="badge badge-accent">AI + Document Automation</span>
+                <span class="badge badge-success">96%–97% Faster</span>
+              </div>
+
+              <h3>AI Input Analysis, PDF Auto-Population &amp; E-Sign Pipeline</h3>
+              <p class="project-summary">
+                End-to-end document preparation system that turns raw copied website text into structured JSON, fills Adobe PDF forms, dispatches e-signatures, and logs tasks automatically.
+              </p>
+
+              <div class="detail-list">
+                <div class="detail-row">
+                  <span class="detail-label">Problem</span>
+                  <p>Staff spent <strong>2–3 hours per document</strong> manually scraping websites and filling PDFs across <strong>4–5 documents per transaction</strong> (8–15 hours total per transaction).</p>
+                </div>
+                <div class="detail-row">
+                  <span class="detail-label">Solution</span>
+                  <p>Users paste raw site data once. AI extracts fields into a strict JSON schema, <strong>Encodian API</strong> populates the Adobe PDF form, <strong>Adobe Sign API</strong> sends it to the client, and <strong>Monday.com API</strong> tracks signature status.</p>
+                </div>
+                <div class="detail-row">
+                  <span class="detail-label">Result</span>
+                  <p>Cut prep time to <strong>5 minutes per document</strong> (<strong>20–25 mins per transaction</strong>)—saving <strong>7.7 to 14.6 hours per transaction</strong> (96%–97% reduction).</p>
+                </div>
+              </div>
+
+              <div class="tech-tags">
+                <span>AI / Structured JSON</span>
+                <span>Encodian API</span>
+                <span>Adobe Sign API</span>
+                <span>Monday.com API</span>
+                <span>Make / n8n / Power Automate</span>
+              </div>
+            </div>
+
+            <div class="project-artifact">
+              <div class="artifact-tabs" role="tablist">
+                <button class="artifact-tab active" data-target="doc-tab-1">Architecture Flow</button>
+                <button class="artifact-tab" data-target="doc-tab-2">Interactive JSON Demo</button>
+              </div>
+
+              <!-- Architecture Diagram -->
+              <div class="artifact-panel active" id="doc-tab-1">
+                <div class="arch-canvas" data-lightbox="true" data-caption="AI Document Generation & E-Sign Architecture">
+                  <div class="arch-title">End-to-End Document &amp; E-Signature Pipeline</div>
+                  <div class="arch-flow horizontal-wrap">
+                    <div class="arch-node">
+                      <i data-lucide="clipboard-paste"></i>
+                      <strong>1. Web Input</strong>
+                      <span>User pastes raw site text</span>
+                    </div>
+                    <div class="arch-arrow">→</div>
+                    <div class="arch-node accent">
+                      <i data-lucide="brain-circuit"></i>
+                      <strong>2. AI Parser</strong>
+                      <span>Strict JSON schema output</span>
+                    </div>
+                    <div class="arch-arrow">→</div>
+                    <div class="arch-node">
+                      <i data-lucide="file-text"></i>
+                      <strong>3. Encodian API</strong>
+                      <span>Auto-fills Adobe PDF fields</span>
+                    </div>
+                    <div class="arch-arrow">→</div>
+                    <div class="arch-node">
+                      <i data-lucide="pen-tool"></i>
+                      <strong>4. Adobe Sign API</strong>
+                      <span>Sends PDF to client</span>
+                    </div>
+                    <div class="arch-arrow">→</div>
+                    <div class="arch-node success">
+                      <i data-lucide="kanban"></i>
+                      <strong>5. Monday.com API</strong>
+                      <span>Creates &amp; tracks task</span>
+                    </div>
+                  </div>
+                  <div class="arch-metrics-strip">
+                    <div><span>Before:</span> <strong>8–15 hrs / transaction</strong></div>
+                    <div><span>After:</span> <strong>20–25 mins / transaction</strong></div>
+                    <div><span>Savings:</span> <strong class="text-success">~7.7–14.6 hrs saved (96%+)</strong></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Interactive JSON Parse Console -->
+              <div class="artifact-panel" id="doc-tab-2">
+                <div class="demo-console">
+                  <div class="console-header">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                    <span class="console-title">ai_pdf_pipeline.json</span>
+                    <button id="runDemoBtn" class="demo-run-btn">▶ Run Parse</button>
+                  </div>
+                  <div class="console-body">
+                    <div class="console-label">Raw Website Text (User Input)</div>
+                    <pre class="code-snippet input-snippet">"Project: Oakridge Commercial Retrofit | Client: Apex Builders LLC | Docs Needed: 5 | Contact: Sarah Jenkins (s.jenkins@apex.example) | Target Close: 2026-12-10"</pre>
+                    <div class="console-label">Validated JSON Payload → Encodian → Adobe Sign → Monday.com</div>
+                    <pre id="jsonOutput" class="code-snippet output-snippet">Click "Run Parse" to preview the structured JSON output...</pre>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 4: THRIVE ON-PREM MSSQL -> DATAVERSE -> POWER APPS -->
+          <article class="project-card reveal" data-categories="power-platform python">
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="badge badge-accent">On-Prem MSSQL • Power Apps</span>
+                <span class="badge">Thrive Comprehensive Medical Group</span>
+              </div>
+
+              <h3>On-Premise MSSQL to Dataverse &amp; Power Apps System</h3>
+              <p class="project-summary">
+                Connected legacy on-premise MSSQL Server databases into Microsoft Dataverse and Power Apps so internal teams could access live operational data and reporting.
+              </p>
+
+              <div class="detail-list">
+                <div class="detail-row">
+                  <span class="detail-label">Problem</span>
+                  <p>Core operational data was locked inside an on-premise MSSQL Server, making daily lookups and reporting slow for staff.</p>
+                </div>
+                <div class="detail-row">
+                  <span class="detail-label">Solution</span>
+                  <p>Built data-gathering pipelines from on-prem <strong>MSSQL</strong> into <strong>Dataverse</strong>, surfaced clean dashboards in <strong>Power Apps</strong> and <strong>SharePoint</strong>, and managed role-based access with <strong>Microsoft Entra ID</strong>.</p>
+                </div>
+                <div class="detail-row">
+                  <span class="detail-label">Result</span>
+                  <p>Delivered secure, centralized data access, automated routine admin flows, and eliminated manual database exports.</p>
+                </div>
+              </div>
+
+              <div class="tech-tags">
+                <span>On-Prem MSSQL</span>
+                <span>SQL</span>
+                <span>Dataverse</span>
+                <span>Power Apps</span>
+                <span>Power Automate</span>
+                <span>Microsoft Entra ID</span>
+              </div>
+            </div>
+
+            <div class="project-artifact">
+              <div class="arch-canvas" data-lightbox="true" data-caption="On-Prem MSSQL to Dataverse & Power Apps Architecture">
+                <div class="arch-title">Hybrid On-Premises to Cloud App Architecture</div>
+                <div class="arch-flow">
+                  <div class="arch-node">
+                    <i data-lucide="hard-drive"></i>
+                    <strong>On-Prem MSSQL</strong>
+                    <span>Source queries &amp; views</span>
+                  </div>
+                  <div class="arch-arrow">→</div>
+                  <div class="arch-node">
+                    <i data-lucide="arrow-left-right"></i>
+                    <strong>Data Gateway / Sync</strong>
+                    <span>Scheduled &amp; event-driven</span>
+                  </div>
+                  <div class="arch-arrow">→</div>
+                  <div class="arch-node accent">
+                    <i data-lucide="table-2"></i>
+                    <strong>Dataverse</strong>
+                    <span>Normalized cloud tables</span>
+                  </div>
+                  <div class="arch-arrow">→</div>
+                  <div class="arch-node success">
+                    <i data-lucide="layout-dashboard"></i>
+                    <strong>Power Apps UI</strong>
+                    <span>Live staff app &amp; reports</span>
+                  </div>
+                </div>
+                <div class="arch-footer-bar">
+                  <span><i data-lucide="shield-check"></i> Access Control &amp; Security Roles via Microsoft Entra ID (Azure AD)</span>
+                  <span><i data-lucide="folder-sync"></i> Document Storage in SharePoint</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 5: REAL ESTATE CRM (KW COMMAND -> DOCUSIGN) -->
+          <article class="project-card reveal" data-categories="power-platform automation">
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="badge badge-accent">CRM Hygiene • DocuSign API</span>
+                <span class="badge">Augusta, GA Real Estate</span>
+              </div>
+
+              <h3>KW Command CRM Data Hygiene &amp; DocuSign Automation</h3>
+              <p class="project-summary">
+                Automated client data extraction, field normalization, and contract dispatch between Keller Williams Command CRM and DocuSign using Power Automate.
+              </p>
+
+              <div class="detail-list">
+                <div class="detail-row">
+                  <span class="detail-label">Problem</span>
+                  <p>Real estate coordinators manually copied client records from KW Command into DocuSign packets while dealing with inconsistent CRM fields and activity logs.</p>
+                </div>
+                <div class="detail-row">
+                  <span class="detail-label">Solution</span>
+                  <p>Built <strong>Power Automate</strong> workflows to pull and normalize client data from <strong>KW Command</strong>, track deal activities cleanly, and populate &amp; send envelopes via the <strong>DocuSign API</strong>.</p>
+                </div>
+                <div class="detail-row">
+                  <span class="detail-label">Result</span>
+                  <p>Removed manual re-entry errors, kept CRM records clean for reporting, and sped up contract turnaround from onboarding to close.</p>
+                </div>
+              </div>
+
+              <div class="tech-tags">
+                <span>KW Command CRM</span>
+                <span>Power Automate</span>
+                <span>DocuSign API</span>
+                <span>CRM Data Hygiene</span>
+                <span>Activity Reporting</span>
+              </div>
+            </div>
+
+            <div class="project-artifact">
+              <div class="arch-canvas" data-lightbox="true" data-caption="KW Command CRM to DocuSign Automation">
+                <div class="arch-title">Real Estate CRM Normalization &amp; Contract Dispatch</div>
+                <div class="arch-flow">
+                  <div class="arch-node">
+                    <i data-lucide="users"></i>
+                    <strong>KW Command CRM</strong>
+                    <span>Client &amp; listing records</span>
+                  </div>
+                  <div class="arch-arrow">→</div>
+                  <div class="arch-node accent">
+                    <i data-lucide="filter"></i>
+                    <strong>Normalize &amp; Clean</strong>
+                    <span>Standardize fields &amp; logs</span>
+                  </div>
+                  <div class="arch-arrow">→</div>
+                  <div class="arch-node">
+                    <i data-lucide="zap"></i>
+                    <strong>Power Automate</strong>
+                    <span>API payload mapping</span>
+                  </div>
+                  <div class="arch-arrow">→</div>
+                  <div class="arch-node success">
+                    <i data-lucide="file-signature"></i>
+                    <strong>DocuSign API</strong>
+                    <span>Auto-fill &amp; send to client</span>
+                  </div>
+                </div>
+                <div class="arch-footer-bar">
+                  <span><i data-lucide="check-circle-2"></i> Zero manual copy-paste into contracts</span>
+                  <span><i data-lucide="activity"></i> Clean activity tracking &amp; reporting</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 6: COPILOT STUDIO KNOWLEDGE BOT -->
+          <article class="project-card reveal" data-categories="ai power-platform">
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="badge badge-accent">Copilot Studio • AI Agents</span>
+                <span class="badge badge-success">Deployed to Production</span>
+              </div>
+
+              <h3>Internal AI Knowledge &amp; SOP Bot (Copilot Studio)</h3>
+              <p class="project-summary">
+                Built and published production AI bots in Microsoft Copilot Studio connected directly to internal company documents to answer staff questions and draft SOPs.
+              </p>
+
+              <div class="detail-list">
+                <div class="detail-row">
+                  <span class="detail-label">Problem</span>
+                  <p>Employees wasted time searching scattered folders for company procedures or repeatedly asking team leads basic operational questions.</p>
+                </div>
+                <div class="detail-row">
+                  <span class="detail-label">Solution</span>
+                  <p>Configured <strong>Copilot Studio</strong> agents grounded on internal company files and SharePoint libraries, with structured instructions to generate SOPs and cite internal sources.</p>
+                </div>
+                <div class="detail-row">
+                  <span class="detail-label">Result</span>
+                  <p>Published to production for daily staff use—providing instant, grounded answers and faster onboarding documentation.</p>
+                </div>
+              </div>
+
+              <div class="tech-tags">
+                <span>Microsoft Copilot Studio</span>
+                <span>RAG / Company Data</span>
+                <span>SOP Generation</span>
+                <span>SharePoint Knowledge</span>
+                <span>Production Rollout</span>
+              </div>
+            </div>
+
+            <!-- Interactive Copilot Bot Preview -->
+            <div class="project-artifact">
+              <div class="bot-preview">
+                <div class="bot-header">
+                  <div class="bot-title-group">
+                    <span class="bot-avatar"><i data-lucide="bot"></i></span>
+                    <div>
+                      <strong>Internal Operations Bot</strong>
+                      <span class="bot-sub">Connected to Company SharePoint &amp; SOP Library</span>
+                    </div>
+                  </div>
+                  <span class="bot-status">● Production</span>
+                </div>
+
+                <div class="bot-messages" id="botMessages">
+                  <div class="bot-msg assistant">
+                    Hi — ask a question about internal workflows, or click a sample prompt below to see how the bot responds using company data.
+                  </div>
+                </div>
+
+                <div class="bot-prompts">
+                  <button class="bot-prompt-btn" data-prompt="sop">Generate Client Onboarding SOP</button>
+                  <button class="bot-prompt-btn" data-prompt="esign">How do we send a PDF for signature?</button>
+                  <button class="bot-prompt-btn" data-prompt="access">How to request Power Apps access?</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Education Section -->
+    <section id="experience" class="section alt-bg">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Background</span>
+          <h2>Experience &amp; Education</h2>
+        </div>
+
+        <div class="timeline-grid">
+          <div class="timeline-col reveal">
+            <h3 class="col-heading">Experience</h3>
+
+            <div class="timeline-item">
+              <div class="timeline-date">Apr 2025 – Jul 2026</div>
+              <h4>Power Platform Developer &amp; Automations Engineer</h4>
+              <div class="timeline-org">Freelance / Solutions Consultant • Metro Manila, PH</div>
+              <ul>
+                <li>Built multi-tier Power Apps, Power Pages, and Dataverse applications for business operations.</li>
+                <li>Developed Power Automate and n8n cloud workflows with error handling and custom REST APIs.</li>
+                <li>Implemented AI Builder and Python pipelines for document classification, extraction, and routing.</li>
+              </ul>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-date">May 2023 – Apr 2025</div>
+              <h4>Technical Project Manager</h4>
+              <div class="timeline-org">Thrive Comprehensive Medical Group • Los Angeles, CA (Remote)</div>
+              <ul>
+                <li>Built Power Apps connected to on-premise MSSQL databases and SharePoint for internal reporting.</li>
+                <li>Automated recurring administrative tasks using scheduled and event-driven Power Automate flows.</li>
+                <li>Managed user provisioning, security roles, and access governance via Microsoft Entra ID.</li>
+              </ul>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-date">Dec 2021 – Mar 2023</div>
+              <h4>Real Estate Operations &amp; CRM Coordinator</h4>
+              <div class="timeline-org">Cyberbacker • Ogden, UT (Remote)</div>
+              <ul>
+                <li>Managed transaction workflows from client onboarding to close with compliance documentation.</li>
+                <li>Cleaned and maintained CRM databases and built automated lead tracking.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-col reveal">
+            <h3 class="col-heading">Education &amp; License</h3>
+
+            <div class="timeline-item">
+              <div class="timeline-date">2025 – Present</div>
+              <h4>Master of Engineering in Artificial Intelligence</h4>
+              <div class="timeline-org">University of the Philippines Diliman</div>
+              <p class="timeline-note">Focus: Applied Machine Learning, Intelligent Systems, and AI-driven Automation.</p>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-date">2018 – 2022</div>
+              <h4>Bachelor of Science in Electronics Engineering</h4>
+              <div class="timeline-org">Quezon City University</div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-date">2023 – 2026</div>
+              <h4>Licensed Electronics Engineer (ECE)</h4>
+              <div class="timeline-org">Professional Regulation Commission (PRC), Philippines</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container contact-box reveal">
+        <div>
+          <span class="section-tag">Contact</span>
+          <h2>Let's Connect</h2>
+          <p>Metro Manila, Philippines • Open to full-time remote roles. Happy to walk through any of these systems live.</p>
+        </div>
+
+        <div class="contact-actions">
+          <div class="contact-card">
+            <div class="contact-label">Email</div>
+            <div class="contact-value" id="emailText">joshualeriep@gmail.com</div>
+            <button id="copyEmailBtn" class="btn btn-primary btn-sm">Copy Email</button>
+          </div>
+          <div class="contact-card">
+            <div class="contact-label">Phone</div>
+            <div class="contact-value">+63 961 965 3598</div>
+            <a href="mailto:joshualeriep@gmail.com" class="btn btn-secondary btn-sm">Send Email</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> Joshua Lerie Payonan</span>
+      <span>HTML • CSS • JavaScript</span>
+    </div>
+  </footer>
+
+  <!-- Full-Screen Lightbox Modal -->
+  <div id="lightboxModal" class="modal" aria-hidden="true">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-dialog" role="dialog" aria-modal="true">
+      <div class="modal-header">
+        <span id="modalCaption">Preview</span>
+        <button id="closeModalBtn" class="icon-btn" aria-label="Close preview">✕</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
